@@ -61,12 +61,10 @@
 
   /* Logo accueil */
   .logo-cadre {
-    width: 220px; height: 220px; margin: 0 auto 22px;
-    border-radius: 50%; overflow: hidden;
-    background: var(--creme-2); border: 5px solid var(--olive);
+    width: 250px; height: auto; margin: 0 auto 22px;
     display: flex; align-items: center; justify-content: center;
   }
-  .logo-cadre img { width: 100%; height: 100%; object-fit: cover; }
+  .logo-cadre img { width: 100%; height: auto; }
   .logo-cadre .placeholder { color: var(--olive); font-size: 0.85rem; letter-spacing: 2px; text-align: center; }
 
   /* Bandeau vidéo d'accueil */
@@ -92,6 +90,9 @@
 
   /* ===== Sections ===== */
   section { padding: 70px 8%; }
+  #presentation { background: var(--terra); color: var(--creme); }
+  #presentation h2 { color: var(--creme); }
+  #presentation .sous-titre { color: var(--creme); opacity: 0.9; }
   .paire { display: flex; gap: 50px; align-items: center; flex-wrap: wrap; justify-content: center; }
   .paire .texte { flex: 1 1 380px; max-width: 560px; }
   .paire .texte p { margin-bottom: 14px; }
@@ -151,6 +152,7 @@
   #contact .sous-titre { color: var(--terra); }
   #contact p { margin: 10px auto; max-width: 560px; }
   .liens-contact { margin-top: 26px; display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
+  .tel-affiche { margin-top: 20px; font-size: 1.35rem; font-weight: 700; letter-spacing: 1.5px; }
   .btn-contact {
     display: inline-flex; align-items: center; gap: 10px;
     background: var(--creme); color: var(--olive-fonce);
@@ -181,8 +183,8 @@
 <!-- ===================== HERO ===================== -->
 <section class="hero" id="accueil">
   <div class="logo-cadre">
-    <!-- LOGO : remplacez ce bloc par <img src="logo.jpg" alt="Logo L'Échappée Mel" /> -->
-    <div class="placeholder">EMPLACEMENT<br/>LOGO</div>
+    <img src="logo.png" alt="Logo L'Échappée Mel — Respirez, ressentez, rayonnez" onerror="this.style.display='none'; document.getElementById('logo-repli').style.display='flex';" />
+    <div class="placeholder" id="logo-repli" style="display:none;">EMPLACEMENT<br/>LOGO</div>
   </div>
   <h1>L'ÉCHAPPÉE MEL</h1>
   <p class="accroche">La parenthèse bien-être, pensée pour les femmes, qui vient à toi</p>
@@ -212,7 +214,7 @@
     </div>
     <div class="texte">
       <p>Je m'appelle Mélanie et j'ai créé <strong>L'Échappée Mel</strong> avec une idée simple : le massage bien-être ne devrait pas demander de trajet, de parking ni d'organisation. <strong>C'est moi qui viens à vous.</strong></p>
-      <p>Située à Durrenentzen, j'interviens à votre domicile autour de Colmar, Neuf-Brisach et Marckolsheim, avec ma table, mes huiles chaudes et une musique douce. Vous n'avez qu'une chose à faire : vous laisser faire.</p>
+      <p>Située à Durrenentzen, j'interviens à votre domicile autour de Colmar, Neuf-Brisach et Marckolsheim, avec tout le nécessaire. Vous n'avez qu'une chose à faire : vous laisser faire.</p>
       <p>Mes massages sont <strong>des massages de bien-être</strong> : non thérapeutiques, non médicaux, non érotiques. Des parenthèses pour relâcher le corps et apaiser la tête.</p>
     </div>
   </div>
@@ -273,7 +275,8 @@
   <p class="sous-titre">À offrir</p>
   <h2>Les bons cadeaux</h2>
   <p>Un massage est le cadeau qui ne prend pas la poussière : une heure où la personne n'a rien à gérer, rien à porter, rien à prouver.</p>
-  <p style="font-size:0.95rem; opacity:0.85;">Noël, anniversaire, retraite, grossesse, naissance…</p>
+  <p style="font-size:0.95rem; opacity:0.85;">Noël, anniversaire, retraite, grossesse, naissance, cadeaux entre collègues…</p>
+  <p style="margin-top:14px; font-size:0.95rem; opacity:0.9;">🎁 Bon groupé « Future maman » : massage femme enceinte pendant la grossesse, puis massage « Cocon » pour l'après-grossesse.</p>
   <a class="btn btn-olive" href="https://www.instagram.com/lechappee_mel_68" target="_blank" rel="noopener">Demander un bon cadeau sur Instagram</a>
   <p style="margin-top:30px; font-style:italic; opacity:0.75;">🍂 Bientôt : atelier parents / massage bébé, dès début 2027.</p>
 </section>
@@ -286,8 +289,8 @@
   <div class="liens-contact">
     <a class="btn-contact" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">📅 Réserver sur Glaads</a>
     <a class="btn-contact" href="https://www.instagram.com/lechappee_mel_68" target="_blank" rel="noopener">📷 Instagram · @lechappee_mel_68</a>
-    <a class="btn-contact" href="sms:+33684744933">📞 06 84 74 49 33</a>
   </div>
+  <p class="tel-affiche">📞 06 84 74 49 33</p>
   <p style="margin-top:18px; font-size:0.95rem; opacity:0.9;">Contact et renseignements uniquement par SMS ou WhatsApp au 06 84 74 49 33.</p>
   <p style="margin-top:26px; font-size:0.9rem; opacity:0.85;">Paiements acceptés : CB, espèces.<br/>Pour les bons cadeaux dématérialisés, virement via Wero accepté.</p>
 </section>
