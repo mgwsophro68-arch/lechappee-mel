@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>L'Échappée Mel — Massage bien-être à domicile | Colmar, Neuf-Brisach, Marckolsheim</title>
+<meta name="description" content="Mélanie, praticienne en massage bien-être pensé pour les femmes, se déplace à votre domicile autour de Colmar, Neuf-Brisach et Marckolsheim. Amma assis, Abhyanga, Chi Nei Tsang, massage femme enceinte. Sur rendez-vous." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Dosis:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --creme: #F7F2EA;
+    --creme-2: #EDE7DB;
+    --olive: #677A54;
+    --olive-fonce: #5A7247;
+    --terra: #C88C6A;
+    --brun: #4A4436;
+    --texte: #4A4038;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Dosis', 'Century Gothic', 'Trebuchet MS', sans-serif;
+    background: var(--creme);
+    color: var(--texte);
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  h1, h2, h3 { color: var(--olive-fonce); font-weight: 500; }
+  h2 { font-size: 2rem; letter-spacing: 2px; text-align: center; margin-bottom: 8px; }
+  .sous-titre { text-align: center; color: var(--terra); font-size: 0.95rem; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 4px; }
+
+  /* ===== Bandeau supérieur ===== */
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(247, 242, 234, 0.95);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--creme-2);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 5%;
+  }
+  .logo { font-size: 1.3rem; letter-spacing: 3px; color: var(--olive-fonce); font-weight: 600; text-decoration: none; }
+  .logo span { color: var(--terra); }
+  nav a { color: var(--brun); text-decoration: none; margin-left: 26px; font-size: 1rem; letter-spacing: 1px; }
+  nav a:hover { color: var(--olive); }
+  .btn-resa-header {
+    background: var(--olive); color: var(--creme) !important;
+    padding: 8px 20px; border-radius: 999px; font-weight: 600;
+  }
+  .btn-resa-header:hover { background: var(--olive-fonce); }
+  @media (max-width: 720px) { nav a:not(.btn-resa-header) { display: none; } }
+
+  /* ===== Hero ===== */
+  .hero {
+    text-align: center;
+    padding: 90px 8% 70px;
+    background: linear-gradient(180deg, var(--creme) 0%, var(--creme-2) 100%);
+  }
+  .hero .rameau { margin-bottom: 18px; }
+
+  /* Logo accueil */
+  .logo-cadre {
+    width: 220px; height: 220px; margin: 0 auto 22px;
+    border-radius: 50%; overflow: hidden;
+    background: var(--creme-2); border: 5px solid var(--olive);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .logo-cadre img { width: 100%; height: 100%; object-fit: cover; }
+  .logo-cadre .placeholder { color: var(--olive); font-size: 0.85rem; letter-spacing: 2px; text-align: center; }
+
+  /* Bandeau vidéo d'accueil */
+  .video-bandeau { padding: 0; }
+  .video-bandeau video {
+    display: block; width: 100%;
+    max-height: 70vh; object-fit: cover;
+    background: var(--creme-2);
+  }
+  .hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); letter-spacing: 4px; font-weight: 500; }
+  .hero .accroche { font-size: 1.25rem; color: var(--brun); margin-top: 10px; font-style: italic; }
+  .hero .zone { margin-top: 14px; font-size: 1.05rem; opacity: 0.85; }
+  .btn {
+    display: inline-block; margin-top: 28px;
+    background: var(--terra); color: #fff;
+    padding: 14px 38px; border-radius: 999px;
+    text-decoration: none; font-size: 1.1rem; font-weight: 600; letter-spacing: 1px;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .btn:hover { background: #B07554; transform: translateY(-2px); }
+  .btn-olive { background: var(--olive); }
+  .btn-olive:hover { background: var(--olive-fonce); }
+
+  /* ===== Sections ===== */
+  section { padding: 70px 8%; }
+  .paire { display: flex; gap: 50px; align-items: center; flex-wrap: wrap; justify-content: center; }
+  .paire .texte { flex: 1 1 380px; max-width: 560px; }
+  .paire .texte p { margin-bottom: 14px; }
+
+  /* Emplacement photo : remplacez melanie.jpg par votre photo */
+  .photo-cadre {
+    flex: 0 0 280px; width: 280px; height: 280px;
+    border-radius: 50%;
+    background: var(--creme-2);
+    border: 6px solid var(--olive);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden; margin: 0 auto;
+  }
+  .photo-cadre img { width: 100%; height: 100%; object-fit: cover; }
+  .photo-cadre .placeholder { text-align: center; color: var(--olive); font-size: 0.9rem; letter-spacing: 2px; padding: 20px; }
+
+  /* ===== Soins ===== */
+  #soins { background: var(--creme-2); }
+  .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 26px; margin-top: 40px; }
+  .soin {
+    background: var(--creme); border-radius: 18px; padding: 28px 26px;
+    border: 1px solid #E8DCC9;
+    display: flex; flex-direction: column;
+  }
+  .soin h3 { font-size: 1.25rem; letter-spacing: 1px; }
+  .soin .meta { color: var(--terra); font-weight: 600; margin: 6px 0 10px; font-size: 1.05rem; }
+  .soin p { font-size: 0.98rem; opacity: 0.9; }
+  .soin.bientot { border-style: dashed; opacity: 0.75; }
+
+  /* ===== Encart tarif découverte ===== */
+  .encart-decouverte {
+    margin: 50px auto 0; max-width: 760px;
+    background: var(--olive); color: var(--creme);
+    border-radius: 18px; padding: 30px 34px; text-align: center;
+  }
+  .encart-decouverte h3 { color: var(--creme); font-size: 1.3rem; letter-spacing: 2px; margin-bottom: 8px; }
+  .encart-decouverte .tarifs-dec { font-size: 1.15rem; font-weight: 600; }
+  .encart-decouverte .note { font-size: 0.85rem; opacity: 0.85; margin-top: 6px; font-style: italic; }
+
+  /* ===== Encart carte fidélité ===== */
+  .encart-fidelite {
+    margin: 26px auto 0; max-width: 760px;
+    background: var(--terra); color: #fff;
+    border-radius: 18px; padding: 30px 34px; text-align: center;
+  }
+  .encart-fidelite h3 { color: #fff; font-size: 1.3rem; letter-spacing: 2px; margin-bottom: 8px; }
+  .encart-fidelite .tarifs-fid { font-size: 1.15rem; font-weight: 600; }
+  .encart-fidelite .note { font-size: 0.85rem; opacity: 0.9; margin-top: 6px; font-style: italic; }
+
+  /* ===== Bons cadeaux ===== */
+  #bons-cadeaux { text-align: center; background: linear-gradient(180deg, var(--creme-2), var(--creme)); }
+  #bons-cadeaux p { max-width: 640px; margin: 14px auto 0; }
+
+  /* ===== Contact ===== */
+  #contact { background: var(--olive-fonce); color: var(--creme); text-align: center; }
+  #contact h2 { color: var(--creme); }
+  #contact .sous-titre { color: var(--terra); }
+  #contact p { margin: 10px auto; max-width: 560px; }
+  .liens-contact { margin-top: 26px; display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
+  .btn-contact {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--creme); color: var(--olive-fonce);
+    padding: 12px 28px; border-radius: 999px; text-decoration: none; font-weight: 600; letter-spacing: 1px;
+  }
+  .btn-contact:hover { background: #fff; }
+  /* Téléphone : complétez votre numéro à la ligne marquée TODO plus bas dans le code */
+  .tel-placeholder { margin-top: 20px; font-size: 0.9rem; opacity: 0.7; font-style: italic; }
+
+  /* ===== Pied de page ===== */
+  footer { background: #4E5A47; color: var(--creme); padding: 30px 8%; font-size: 0.82rem; text-align: center; }
+  footer .mentions { opacity: 0.8; line-height: 1.7; }
+  footer a { color: var(--creme); }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#accueil">L'ÉCHAPPÉE MEL<span>.</span></a>
+  <nav>
+    <a href="#soins">Les soins</a>
+    <a href="#bons-cadeaux">Bons cadeaux</a>
+    <a href="#contact">Contact</a>
+    <a class="btn-resa-header" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">Réserver</a>
+  </nav>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="accueil">
+  <div class="logo-cadre">
+    <!-- LOGO : remplacez ce bloc par <img src="logo.jpg" alt="Logo L'Échappée Mel" /> -->
+    <div class="placeholder">EMPLACEMENT<br/>LOGO</div>
+  </div>
+  <h1>L'ÉCHAPPÉE MEL</h1>
+  <p class="accroche">La parenthèse bien-être, pensée pour les femmes, qui vient à toi</p>
+  <p class="zone">Massage bien-être à domicile · région de Colmar, Neuf-Brisach et Marckolsheim</p>
+  <a class="btn" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">Réserver mon massage</a>
+</section>
+
+<!-- ===================== VIDÉO D'ACCUEIL ===================== -->
+<!-- VIDÉO : déposez votre fichier "video-accueil.mp4" à côté de index.html -->
+<section class="video-bandeau" id="video">
+  <video autoplay muted loop playsinline poster="logo.jpg">
+    <source src="video-accueil.mp4" type="video/mp4" />
+    Votre navigateur ne prend pas en charge la vidéo.
+  </video>
+</section>
+
+<!-- ===================== PRÉSENTATION ===================== -->
+<section id="presentation">
+  <p class="sous-titre">Qui suis-je ?</p>
+  <h2>Mélanie, praticienne bien-être</h2>
+  <br />
+  <div class="paire">
+    <!-- PHOTO : déposez le fichier "melanie.jpg" à côté de index.html -->
+    <div class="photo-cadre">
+      <img src="melanie.jpg" alt="Mélanie, L'Échappée Mel" onerror="this.style.display='none'; document.getElementById('photo-repli').style.display='flex';" />
+      <div class="placeholder" id="photo-repli" style="display:none;">EMPLACEMENT<br/>PHOTO<br/>📷</div>
+    </div>
+    <div class="texte">
+      <p>Je m'appelle Mélanie et j'ai créé <strong>L'Échappée Mel</strong> avec une idée simple : le massage bien-être ne devrait pas demander de trajet, de parking ni d'organisation. <strong>C'est moi qui viens à vous.</strong></p>
+      <p>Située à Durrenentzen, j'interviens à votre domicile autour de Colmar, Neuf-Brisach et Marckolsheim, avec ma table, mes huiles chaudes et une musique douce. Vous n'avez qu'une chose à faire : vous laisser faire.</p>
+      <p>Mes massages sont <strong>des massages de bien-être</strong> : non thérapeutiques, non médicaux, non érotiques. Des parenthèses pour relâcher le corps et apaiser la tête.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SOINS ===================== -->
+<section id="soins">
+  <p class="sous-titre">Les soins</p>
+  <h2>Choisissez votre parenthèse</h2>
+  <div class="grille">
+    <div class="soin">
+      <h3>Amma assis <small style="font-weight:400">(homme / femme)</small></h3>
+      <p class="meta">20 min · 25 €</p>
+      <p>Dos, épaules, mains, tête. Sur chaise ergonomique, habillé(e). La pause parfaite, même en journée.</p>
+    </div>
+    <div class="soin">
+      <h3>« Extrême douceur »</h3>
+      <p class="meta">45 min · 50 €</p>
+      <p>Extrémités pieds, mains, tête, sans avoir besoin de se déshabiller. La douceur avant tout.</p>
+    </div>
+    <div class="soin">
+      <h3>Chi Nei Tsang</h3>
+      <p class="meta">1h15 · 65 €</p>
+      <p>Massage du ventre. Dénoue les tensions, libère les émotions.</p>
+    </div>
+    <div class="soin">
+      <h3>Ayurvédique Abhyanga</h3>
+      <p class="meta">1h15 · 65 €</p>
+      <p>De la tête aux pieds. Relance et réharmonise la circulation de l'énergie vitale.</p>
+    </div>
+    <div class="soin">
+      <h3>Femme enceinte</h3>
+      <p class="meta">1h · 65 €</p>
+      <p>Position latérale et semi-allongée, du 4ᵉ au 8ᵉ mois de grossesse. Un moment rien que pour vous deux.</p>
+    </div>
+    <div class="soin">
+      <h3>« Cocon »</h3>
+      <p class="meta">1h · 65 €</p>
+      <p>Idéal pour celles qui n'aiment pas être allongées sur le ventre, en post-partum ou porteuses de prothèses mammaires. Enveloppant et réconfortant.</p>
+    </div>
+  </div>
+
+  <div class="encart-decouverte">
+    <h3>1ᵉʳ soin au tarif découverte</h3>
+    <p class="tarifs-dec">20 € · 45 € · 50 €</p>
+    <p class="note">Offre de bienvenue, ne s'applique pas aux bons cadeaux.</p>
+  </div>
+
+  <div class="encart-fidelite">
+    <h3>Carte fidélité</h3>
+    <p class="tarifs-fid">6ᵉ massage : −10 % · 12ᵉ massage : −20 %</p>
+    <p class="note">Votre parenthèse récurrente mérite d'être récompensée.</p>
+  </div>
+</section>
+
+<!-- ===================== ATELIER + BONS CADEAUX ===================== -->
+<section id="bons-cadeaux">
+  <p class="sous-titre">À offrir</p>
+  <h2>Les bons cadeaux</h2>
+  <p>Un massage est le cadeau qui ne prend pas la poussière : une heure où la personne n'a rien à gérer, rien à porter, rien à prouver.</p>
+  <p style="font-size:0.95rem; opacity:0.85;">Noël, anniversaire, retraite, grossesse, naissance…</p>
+  <a class="btn btn-olive" href="https://www.instagram.com/lechappee_mel_68" target="_blank" rel="noopener">Demander un bon cadeau sur Instagram</a>
+  <p style="margin-top:30px; font-style:italic; opacity:0.75;">🍂 Bientôt : atelier parents / massage bébé, dès début 2027.</p>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+  <p class="sous-titre">Contact</p>
+  <h2>On organise votre parenthèse ?</h2>
+  <p>Réservation en ligne en deux clics, ou un petit message pour toute question.</p>
+  <div class="liens-contact">
+    <a class="btn-contact" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">📅 Réserver sur Glaads</a>
+    <a class="btn-contact" href="https://www.instagram.com/lechappee_mel_68" target="_blank" rel="noopener">📷 Instagram · @lechappee_mel_68</a>
+    <a class="btn-contact" href="sms:+33684744933">📞 06 84 74 49 33</a>
+  </div>
+  <p style="margin-top:18px; font-size:0.95rem; opacity:0.9;">Contact et renseignements uniquement par SMS ou WhatsApp au 06 84 74 49 33.</p>
+  <p style="margin-top:26px; font-size:0.9rem; opacity:0.85;">Paiements acceptés : CB, espèces.<br/>Pour les bons cadeaux dématérialisés, virement via Wero accepté.</p>
+</section>
+
+<!-- ===================== PIED DE PAGE ===================== -->
+<footer>
+  <div class="mentions">
+    <strong>L'Échappée Mel</strong> — [Prénom Nom], Entrepreneur individuel<br/>
+    SIRET [XXX XXX XXX XXXXX] · [Adresse complète], 68600 Durrenentzen<br/>
+    Massage de bien-être non thérapeutique, non médical, non érotique.<br/>
+    <a href="https://www.instagram.com/lechappee_mel_68">Instagram</a> · <a href="https://glaads.com/profil-professionnel/l-echappee-mel">Glaads</a> · lechappeemel.fr
+  </div>
+</footer>
+
+</body>
+</html>
