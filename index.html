@@ -45,15 +45,15 @@
   nav a { color: var(--brun); text-decoration: none; margin-left: 26px; font-size: 1rem; letter-spacing: 1px; }
   nav a:hover { color: var(--olive); }
   .btn-resa-header {
-    background: var(--olive); color: var(--creme) !important;
+    background: var(--terra); color: var(--creme) !important;
     padding: 8px 20px; border-radius: 999px; font-weight: 600;
   }
-  .btn-resa-header:hover { background: var(--olive-fonce); }
+  .btn-resa-header:hover { background: #B07554; }
   .btn-cadeau-header {
-    border: 1.5px solid var(--terra); color: var(--terra) !important;
+    border: 1.5px solid var(--olive); color: var(--olive) !important;
     padding: 8px 20px; border-radius: 999px; font-weight: 600;
   }
-  .btn-cadeau-header:hover { background: var(--terra); color: #fff !important; }
+  .btn-cadeau-header:hover { background: var(--olive); color: var(--creme) !important; }
   @media (max-width: 720px) { nav a:not(.btn-resa-header):not(.btn-cadeau-header) { display: none; } }
 
   /* ===== Hero ===== */
@@ -93,10 +93,9 @@
   .btn-olive { background: var(--olive); }
   .btn-olive:hover { background: var(--olive-fonce); }
   .btn-fantome {
-    background: transparent; color: var(--olive-fonce);
-    border: 2px solid var(--olive);
+    background: var(--olive); color: var(--creme);
   }
-  .btn-fantome:hover { background: var(--olive); color: #fff; }
+  .btn-fantome:hover { background: var(--olive-fonce); }
   .hero-boutons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
   .hero-boutons .btn { margin-top: 28px; }
 
@@ -167,10 +166,10 @@
   .liens-contact { margin-top: 26px; display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
   .btn-contact {
     display: inline-flex; align-items: center; gap: 10px;
-    background: var(--creme); color: var(--olive-fonce);
+    background: var(--terra); color: #fff;
     padding: 12px 28px; border-radius: 999px; text-decoration: none; font-weight: 600; letter-spacing: 1px;
   }
-  .btn-contact:hover { background: #fff; }
+  .btn-contact:hover { background: #B07554; }
   /* Téléphone : complétez votre numéro à la ligne marquée TODO plus bas dans le code */
   .tel-placeholder { margin-top: 20px; font-size: 0.9rem; opacity: 0.7; font-style: italic; }
 
@@ -213,11 +212,11 @@
   .bulle-noel .accroche-noel { color: #D9BC7A; font-weight: 600; font-size: 1.12rem; letter-spacing: 1px; }
   .bulle-noel .btn-noel {
     display: inline-block; margin-top: 18px;
-    background: #D9BC7A; color: #3A3138; text-decoration: none;
+    background: var(--olive); color: var(--creme); text-decoration: none;
     padding: 13px 30px; border-radius: 999px;
     font-weight: 600; letter-spacing: 1px; font-size: 1.05rem;
   }
-  .bulle-noel .btn-noel:hover { background: #C9A96A; }
+  .bulle-noel .btn-noel:hover { background: var(--olive-fonce); }
   .bulle-noel .mini-note { margin-top: 14px; font-size: 0.85rem; font-style: italic; opacity: 0.75; color: var(--creme-2); }
 </style>
 </head>
@@ -229,7 +228,7 @@
     <a href="#soins">Les massages bien-être</a>
     <a href="#bons-cadeaux">Bons cadeaux</a>
     <a href="#contact">Contact</a>
-    <a class="btn-cadeau-header" href="#bons-cadeaux">🎁 Bon cadeau</a>
+    <a class="btn-cadeau-header" href="#bons-cadeaux">Bon cadeau</a>
     <a class="btn-resa-header" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">Réserver</a>
   </nav>
 </header>
@@ -245,7 +244,7 @@
   <p class="zone">Massage bien-être à domicile · région de Colmar, Neuf-Brisach et Marckolsheim</p>
   <div class="hero-boutons">
     <a class="btn" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">Réserver mon massage</a>
-    <a class="btn btn-fantome" href="#bons-cadeaux">🎁 Commander un bon cadeau</a>
+    <a class="btn btn-fantome" href="#bons-cadeaux">Commander un bon cadeau</a>
   </div>
 </section>
 
@@ -316,7 +315,7 @@
   </div>
 
   <div class="encart-decouverte">
-    <h3>1ers soins au tarif découverte</h3>
+    <h3>1ers massages au tarif découverte</h3>
     <p class="note">Offre de bienvenue, ne s'applique pas aux bons cadeaux. Tarifs communiqués sur demande.</p>
   </div>
 
