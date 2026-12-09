@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aperçu — Bulle de Noël (maquette)</title>
+<style>
+  :root {
+    --creme: #F7F2EA;
+    --creme-2: #EDE7DB;
+    --olive: #677A54;
+    --olive-fonce: #5A7247;
+    --terra: #C88C6A;
+    --brun: #4A4436;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Dosis', 'Century Gothic', 'Trebuchet MS', sans-serif; background: var(--creme); color: #4A4038; }
+
+  .bandeau-apercu {
+    background: var(--brun); color: var(--creme); text-align: center;
+    padding: 10px 5%; font-size: 0.9rem; letter-spacing: 1px;
+  }
+  .fausse-page { text-align: center; padding: 50px 8%; color: #9A9184; }
+  .fausse-page h1 { color: #C9BFAF; font-size: 2.2rem; letter-spacing: 4px; margin-bottom: 16px; }
+
+  .voile {
+    position: fixed; inset: 0;
+    background: rgba(74, 68, 54, 0.55);
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px; z-index: 100;
+  }
+  .bulle {
+    position: relative;
+    background: var(--creme);
+    border-radius: 24px;
+    max-width: 420px; width: 100%;
+    padding: 40px 34px 34px;
+    text-align: center;
+    border: 3px solid var(--terra);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+  }
+  .bulle .fermer {
+    position: absolute; top: 12px; right: 16px;
+    background: none; border: none; cursor: pointer;
+    font-size: 1.4rem; color: var(--brun); opacity: 0.6;
+  }
+  .bulle .fermer:hover { opacity: 1; }
+  .bulle .guirlande { font-size: 1.6rem; letter-spacing: 6px; margin-bottom: 12px; }
+  .bulle .cadeau { font-size: 3rem; margin-bottom: 8px; }
+  .bulle h2 { color: var(--olive-fonce); font-size: 1.5rem; letter-spacing: 2px; margin-bottom: 10px; }
+  .bulle p { font-size: 1.02rem; line-height: 1.55; margin-bottom: 8px; }
+  .bulle .accroche-noel { color: var(--terra); font-weight: 600; font-size: 1.1rem; }
+  .bulle .btn {
+    display: inline-block; margin-top: 18px;
+    background: var(--terra); color: #fff; text-decoration: none;
+    padding: 13px 30px; border-radius: 999px;
+    font-weight: 600; letter-spacing: 1px; font-size: 1.05rem;
+  }
+  .bulle .btn:hover { background: #B07554; }
+  .bulle .mini-note { margin-top: 14px; font-size: 0.85rem; font-style: italic; opacity: 0.75; }
+  .flocons { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); font-size: 1.8rem; background: var(--creme); padding: 0 14px; }
+</style>
+</head>
+<body>
+
+<div class="bandeau-apercu">Maquette d'aperçu — la bulle de Noël n'est <strong>pas encore</strong> sur ton site. Tu me dis si le visuel te plaît, et je l'intègre ensuite.</div>
+
+<div class="fausse-page">
+  <h1>L'ÉCHAPPÉE MEL</h1>
+  <p>(Aperçu du site en arrière-plan)</p>
+</div>
+
+<div class="voile">
+  <div class="bulle">
+    <span class="flocons">❄️</span>
+    <button class="fermer" title="Fermer" onclick="document.querySelector('.voile').style.display='none'">✕</button>
+    <div class="guirlande">🎄 🎁 🎄</div>
+    <div class="cadeau">🎁</div>
+    <h2>Noël approche…</h2>
+    <p class="accroche-noel">Offrez une parenthèse bien-être</p>
+    <p>Le bon cadeau L'Échappée Mel : un massage à domicile, pour les femmes que vous aimez.</p>
+    <a class="btn" href="#">Commander un bon cadeau</a>
+    <p class="mini-note">Commande simple par SMS ou Instagram 💌</p>
+  </div>
+</div>
+
+</body>
+</html>

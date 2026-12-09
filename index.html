@@ -49,7 +49,12 @@
     padding: 8px 20px; border-radius: 999px; font-weight: 600;
   }
   .btn-resa-header:hover { background: var(--olive-fonce); }
-  @media (max-width: 720px) { nav a:not(.btn-resa-header) { display: none; } }
+  .btn-cadeau-header {
+    border: 1.5px solid var(--terra); color: var(--terra) !important;
+    padding: 8px 20px; border-radius: 999px; font-weight: 600;
+  }
+  .btn-cadeau-header:hover { background: var(--terra); color: #fff !important; }
+  @media (max-width: 720px) { nav a:not(.btn-resa-header):not(.btn-cadeau-header) { display: none; } }
 
   /* ===== Hero ===== */
   .hero {
@@ -87,6 +92,13 @@
   .btn:hover { background: #B07554; transform: translateY(-2px); }
   .btn-olive { background: var(--olive); }
   .btn-olive:hover { background: var(--olive-fonce); }
+  .btn-fantome {
+    background: transparent; color: var(--olive-fonce);
+    border: 2px solid var(--olive);
+  }
+  .btn-fantome:hover { background: var(--olive); color: #fff; }
+  .hero-boutons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .hero-boutons .btn { margin-top: 28px; }
 
   /* ===== Sections ===== */
   section { padding: 70px 8%; }
@@ -120,6 +132,7 @@
   .soin h3 { font-size: 1.25rem; letter-spacing: 1px; }
   .soin .meta { color: var(--terra); font-weight: 600; margin: 6px 0 10px; font-size: 1.05rem; }
   .soin p { font-size: 0.98rem; opacity: 0.9; }
+  .soin .note-certificat { margin-top: 10px; font-size: 0.88rem; color: var(--terra); font-weight: 600; opacity: 1; }
   .soin.bientot { border-style: dashed; opacity: 0.75; }
 
   /* ===== Encart tarif découverte ===== */
@@ -172,9 +185,10 @@
 <header>
   <a class="logo" href="#accueil">L'ÉCHAPPÉE MEL<span>.</span></a>
   <nav>
-    <a href="#soins">Les soins</a>
+    <a href="#soins">Les massages bien-être</a>
     <a href="#bons-cadeaux">Bons cadeaux</a>
     <a href="#contact">Contact</a>
+    <a class="btn-cadeau-header" href="#contact">🎁 Bon cadeau</a>
     <a class="btn-resa-header" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">Réserver</a>
   </nav>
 </header>
@@ -188,7 +202,10 @@
   <h1>L'ÉCHAPPÉE MEL</h1>
   <p class="accroche">La parenthèse bien-être, pensée pour les femmes, qui vient à toi</p>
   <p class="zone">Massage bien-être à domicile · région de Colmar, Neuf-Brisach et Marckolsheim</p>
-  <a class="btn" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">Réserver mon massage</a>
+  <div class="hero-boutons">
+    <a class="btn" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">Réserver mon massage</a>
+    <a class="btn btn-fantome" href="#contact">🎁 Commander un bon cadeau</a>
+  </div>
 </section>
 
 <!-- ===================== VIDÉO D'ACCUEIL ===================== -->
@@ -213,7 +230,7 @@
     </div>
     <div class="texte">
       <p>Je m'appelle Mélanie et j'ai créé <strong>L'Échappée Mel</strong> avec une idée simple : le massage bien-être ne devrait pas demander de trajet, de parking ni d'organisation. <strong>C'est moi qui viens à vous.</strong></p>
-      <p>Située à Durrenentzen, j'interviens à votre domicile autour de Colmar, Neuf-Brisach et Marckolsheim, avec tout le nécessaire. Vous n'avez qu'une chose à faire : vous laisser faire.</p>
+      <p>Située à Durrenentzen, j'interviens à votre domicile autour de Colmar, Neuf-Brisach et Marckolsheim, avec tout le nécessaire. Vous n'avez qu'une chose à faire : vous mettre dans votre bulle.</p>
       <p>Mes massages sont <strong>des massages de bien-être</strong> : non thérapeutiques, non médicaux, non érotiques. Des parenthèses pour relâcher le corps et apaiser la tête.</p>
     </div>
   </div>
@@ -221,7 +238,7 @@
 
 <!-- ===================== SOINS ===================== -->
 <section id="soins">
-  <p class="sous-titre">Les soins</p>
+  <p class="sous-titre">Les massages bien-être</p>
   <h2>Choisissez votre parenthèse</h2>
   <div class="grille">
     <div class="soin">
@@ -248,6 +265,7 @@
       <h3>Femme enceinte</h3>
       <p class="meta">1h · 65 €</p>
       <p>Position latérale et semi-allongée, du 4ᵉ au 8ᵉ mois de grossesse. Un moment rien que pour vous deux.</p>
+      <p class="note-certificat">🤰 Certificat médical demandé pour le rendez-vous.</p>
     </div>
     <div class="soin">
       <h3>« Cocon »</h3>
@@ -257,9 +275,8 @@
   </div>
 
   <div class="encart-decouverte">
-    <h3>1ᵉʳ soin au tarif découverte</h3>
-    <p class="tarifs-dec">20 € · 45 € · 50 €</p>
-    <p class="note">Offre de bienvenue, ne s'applique pas aux bons cadeaux.</p>
+    <h3>1ers soins au tarif découverte</h3>
+    <p class="note">Offre de bienvenue, ne s'applique pas aux bons cadeaux. Tarifs communiqués sur demande.</p>
   </div>
 
   <div class="encart-fidelite">
