@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aperçu — Bulle de Noël (maquette)</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Dosis', 'Century Gothic', 'Trebuchet MS', sans-serif; background: #F7F2EA; color: #4A4038; }
+
+  .bandeau-apercu {
+    background: #4A4436; color: #F7F2EA; text-align: center;
+    padding: 10px 5%; font-size: 0.9rem; letter-spacing: 1px;
+  }
+  .fausse-page { text-align: center; padding: 50px 8%; color: #9A9184; }
+  .fausse-page h1 { color: #C9BFAF; font-size: 2.2rem; letter-spacing: 4px; margin-bottom: 16px; }
+
+  .voile {
+    position: fixed; inset: 0;
+    background: rgba(58, 49, 56, 0.72);
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px; z-index: 100;
+  }
+  .bulle {
+    position: relative;
+    background: #3A3138;
+    border-radius: 24px;
+    max-width: 430px; width: 100%;
+    padding: 42px 36px 34px;
+    text-align: center;
+    border: 1px solid rgba(216, 185, 118, 0.55);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45), inset 0 0 0 5px rgba(58, 49, 56, 1);
+    color: #F7F2EA;
+    overflow: hidden;
+  }
+  .bulle .fermer {
+    position: absolute; top: 12px; right: 16px;
+    background: none; border: none; cursor: pointer;
+    font-size: 1.3rem; color: #F7F2EA; opacity: 0.55;
+  }
+  .bulle .fermer:hover { opacity: 1; }
+
+  .etoile-fond { position: absolute; opacity: 0.7; pointer-events: none; }
+  .etoile-fond.e1 { top: 26px; left: 30px; }
+  .etoile-fond.e2 { top: 70px; right: 44px; }
+  .etoile-fond.e3 { bottom: 90px; left: 24px; opacity: 0.45; }
+  .etoile-fond.e4 { top: 44%; right: 22px; opacity: 0.5; }
+  .etoile-fond.e5 { bottom: 34px; right: 70px; opacity: 0.4; }
+  .etoile-fond.e6 { top: 150px; left: 46px; opacity: 0.35; }
+
+  .illustration { margin: 4px auto 10px; display: block; }
+  .bulle h2 { color: #F7F2EA; font-size: 1.55rem; letter-spacing: 2.5px; margin-bottom: 10px; font-weight: 500; }
+  .bulle p { font-size: 1.02rem; line-height: 1.55; margin-bottom: 8px; color: #F7F2EA; }
+  .bulle .accroche-noel { color: #D9BC7A; font-weight: 600; font-size: 1.12rem; letter-spacing: 1px; }
+  .bulle .btn {
+    display: inline-block; margin-top: 18px;
+    background: #D9BC7A; color: #3A3138; text-decoration: none;
+    padding: 13px 30px; border-radius: 999px;
+    font-weight: 600; letter-spacing: 1px; font-size: 1.05rem;
+    transition: background 0.15s ease;
+  }
+  .bulle .btn:hover { background: #C9A96A; }
+  .bulle .mini-note { margin-top: 14px; font-size: 0.85rem; font-style: italic; opacity: 0.75; color: #EDE7DB; }
+</style>
+</head>
+<body>
+
+<div class="bandeau-apercu">Maquette d'aperçu — la bulle de Noël n'est <strong>pas encore</strong> sur ton site. Tu me dis si le visuel te plaît, et je l'intègre ensuite.</div>
+
+<div class="fausse-page">
+  <h1>L'ÉCHAPPÉE MEL</h1>
+  <p>(Aperçu du site en arrière-plan)</p>
+</div>
+
+<div class="voile">
+  <div class="bulle">
+    <button class="fermer" title="Fermer" onclick="document.querySelector('.voile').style.display='none'">✕</button>
+
+    <svg class="etoile-fond e1" width="16" height="16" viewBox="-8 -8 16 16"><path d="M0,-7 L1.4,-1.4 L7,0 L1.4,1.4 L0,7 L-1.4,1.4 L-7,0 L-1.4,-1.4 Z" fill="none" stroke="#D9BC7A" stroke-width="0.9"/></svg>
+    <svg class="etoile-fond e2" width="12" height="12" viewBox="-8 -8 16 16"><path d="M0,-7 L1.4,-1.4 L7,0 L1.4,1.4 L0,7 L-1.4,1.4 L-7,0 L-1.4,-1.4 Z" fill="none" stroke="#D9BC7A" stroke-width="0.9"/></svg>
+    <svg class="etoile-fond e3" width="14" height="14" viewBox="-8 -8 16 16"><path d="M0,-7 L1.4,-1.4 L7,0 L1.4,1.4 L0,7 L-1.4,1.4 L-7,0 L-1.4,-1.4 Z" fill="none" stroke="#D9BC7A" stroke-width="0.9"/></svg>
+    <svg class="etoile-fond e4" width="10" height="10" viewBox="-8 -8 16 16"><path d="M0,-7 L1.4,-1.4 L7,0 L1.4,1.4 L0,7 L-1.4,1.4 L-7,0 L-1.4,-1.4 Z" fill="none" stroke="#D9BC7A" stroke-width="0.9"/></svg>
+    <svg class="etoile-fond e5" width="13" height="13" viewBox="-8 -8 16 16"><path d="M0,-7 L1.4,-1.4 L7,0 L1.4,1.4 L0,7 L-1.4,1.4 L-7,0 L-1.4,-1.4 Z" fill="none" stroke="#D9BC7A" stroke-width="0.9"/></svg>
+    <svg class="etoile-fond e6" width="9" height="9" viewBox="-8 -8 16 16"><path d="M0,-7 L1.4,-1.4 L7,0 L1.4,1.4 L0,7 L-1.4,1.4 L-7,0 L-1.4,-1.4 Z" fill="none" stroke="#D9BC7A" stroke-width="0.9"/></svg>
+
+    <svg class="illustration" width="200" height="118" viewBox="0 0 200 118" aria-hidden="true">
+      <g stroke="#D9BC7A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M60 30 L46 56 L74 56 Z" />
+        <path d="M60 44 L38 76 L82 76 Z" />
+        <path d="M60 58 L31 96 L89 96 Z" />
+        <path d="M54 96 L54 108 L66 108 L66 96" />
+        <path d="M60 22 l1.6 3.4 3.7 0.5 -2.7 2.6 0.7 3.7 -3.3 -1.8 -3.3 1.8 0.7 -3.7 -2.7 -2.6 3.7 -0.5 Z" />
+        <rect x="122" y="72" width="42" height="32" rx="2" />
+        <rect x="118" y="62" width="50" height="11" rx="2" />
+        <path d="M143 62 L143 104" />
+        <path d="M143 62 C136 50 126 52 130 58 C133 62 143 62 143 62 C150 50 160 52 156 58 C153 62 143 62 143 62" />
+      </g>
+    </svg>
+
+    <h2>Noël approche…</h2>
+    <p class="accroche-noel">Offrez une parenthèse bien-être</p>
+    <p>Le bon cadeau L'Échappée Mel : un massage à domicile, pour les femmes que vous aimez.</p>
+    <a class="btn" href="#">Commander un bon cadeau</a>
+    <p class="mini-note">Commande simple par SMS ou Instagram</p>
+  </div>
+</div>
+
+</body>
+</html>
