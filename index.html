@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>L'Échappée Mel — Massage bien-être à domicile | Colmar, Neuf-Brisach, Marckolsheim</title>
-<meta name="description" content="Mélanie, praticienne en massage bien-être pensé pour les femmes, se déplace à votre domicile autour de Colmar, Neuf-Brisach et Marckolsheim. Amma assis, Abhyanga, Chi Nei Tsang, massage femme enceinte. Sur rendez-vous." />
+<meta name="description" content="Mélanie, praticienne en massage bien-être pensé pour les femmes, se déplace à votre domicile autour de Colmar, Neuf-Brisach et Marckolsheim, dans un rayon de 20 km autour de Durrenentzen. Amma assis, Abhyanga, Chi Nei Tsang, massage femme enceinte. Sur rendez-vous." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -134,6 +134,29 @@
   .soin .note-certificat { margin-top: 10px; font-size: 0.88rem; color: var(--terra); font-weight: 600; opacity: 1; }
   .soin.bientot { border-style: dashed; opacity: 0.75; }
 
+  /* ===== Zone d'intervention ===== */
+  #zone { background: var(--creme); }
+  #zone .intro-zone { max-width: 680px; margin: 0 auto 34px; text-align: center; }
+  .zones-grille {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px; max-width: 1100px; margin: 0 auto;
+  }
+  .zone-bloc {
+    background: var(--creme-2); border-radius: 18px; padding: 24px 22px;
+    border: 1px solid #E8DCC9; text-align: center;
+  }
+  .zone-bloc h3 { font-size: 1.1rem; letter-spacing: 1px; margin-bottom: 14px; }
+  .communes { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .communes span {
+    background: var(--creme); border: 1px solid #E0D5C2;
+    border-radius: 999px; padding: 4px 13px;
+    font-size: 0.9rem; color: var(--brun);
+  }
+  .note-hors-zone {
+    max-width: 680px; margin: 34px auto 0; text-align: center;
+    font-style: italic; opacity: 0.85; font-size: 0.98rem;
+  }
+
   /* ===== Encart tarif découverte ===== */
   .encart-decouverte {
     margin: 50px auto 0; max-width: 760px;
@@ -228,6 +251,7 @@
   <a class="logo" href="#accueil">L'ÉCHAPPÉE MEL<span>.</span></a>
   <nav>
     <a href="#soins">Les massages bien-être</a>
+    <a href="#zone">Zone d'intervention</a>
     <a href="#bons-cadeaux">Bons cadeaux</a>
     <a href="#contact">Contact</a>
     <a class="btn-cadeau-header" href="#bons-cadeaux">Bon cadeau</a>
@@ -328,6 +352,51 @@
   </div>
 </section>
 
+<!-- ===================== ZONE D'INTERVENTION ===================== -->
+<section id="zone">
+  <p class="sous-titre">Où je me déplace</p>
+  <h2>Ma zone d'intervention</h2>
+  <div class="intro-zone">
+    <p>Basée à Durrenentzen, je me déplace chez vous pour vos massages bien-être dans un rayon d'environ 20 km : le secteur de Neuf-Brisach, celui de Marckolsheim et la région de Colmar, ainsi que toutes les communes alentour. Pas de trajet à prévoir, pas de stationnement à chercher : j'apporte la table, le matériel et l'ambiance, vous n'avez qu'à vous laisser aller.</p>
+    <p style="margin-top:12px;">Vous ne trouvez pas votre commune dans la liste ? <a href="#contact">Écrivez-moi</a> : j'étudie toujours la possibilité de me déplacer un peu plus loin, sur demande.</p>
+  </div>
+
+  <div class="zones-grille">
+    <div class="zone-bloc">
+      <h3>Autour de Neuf-Brisach et Durrenentzen</h3>
+      <div class="communes">
+        <span>Baltzenheim</span><span>Biesheim</span><span>Durrenentzen</span><span>Kunheim</span><span>Neuf-Brisach</span><span>Urschenheim</span><span>Volgelsheim</span><span>Weckolsheim</span><span>Wolfgantzen</span>
+      </div>
+    </div>
+    <div class="zone-bloc">
+      <h3>Autour de Marckolsheim (le Ried)</h3>
+      <div class="communes">
+        <span>Artolsheim</span><span>Artzenheim</span><span>Bootzheim</span><span>Bœsenbiesen</span><span>Elsenheim</span><span>Hessenheim</span><span>Heidolsheim</span><span>Mackenheim</span><span>Marckolsheim</span><span>Ohnenheim</span><span>Richtolsheim</span><span>Schwobsheim</span>
+      </div>
+    </div>
+    <div class="zone-bloc">
+      <h3>Autour de Colmar et dans le Ried</h3>
+      <div class="communes">
+        <span>Andolsheim</span><span>Appenwihr</span><span>Bischwihr</span><span>Colmar</span><span>Fortschwihr</span><span>Grussenheim</span><span>Herrlisheim-près-Colmar</span><span>Holtzwihr</span><span>Horbourg-Wihr</span><span>Houssen</span><span>Jebsheim</span><span>Logelheim</span><span>Muntzenheim</span><span>Wickerschwihr</span><span>Sainte-Croix-en-Plaine</span><span>Sundhoffen</span><span>Wintzenheim</span>
+      </div>
+    </div>
+    <div class="zone-bloc">
+      <h3>Vers le vignoble et le sud de Colmar</h3>
+      <div class="communes">
+        <span>Dessenheim</span><span>Eguisheim</span><span>Geiswasser</span><span>Heiteren</span><span>Hettenschlag</span><span>Ingersheim</span><span>Niedermorschwihr</span><span>Obermorschwihr</span><span>Obersaasheim</span><span>Turckheim</span><span>Wettolsheim</span><span>Widensolen</span>
+      </div>
+    </div>
+    <div class="zone-bloc">
+      <h3>Vers la Hardt (Sud-Haut-Rhin)</h3>
+      <div class="communes">
+        <span>Algolsheim</span><span>Balgau</span><span>Fessenheim</span><span>Hirtzfelden</span><span>Nambsheim</span><span>Rustenhart</span><span>Vogelgrun</span>
+      </div>
+    </div>
+  </div>
+
+  <p class="note-hors-zone">Vous êtes juste à côté de cette zone ? Contactez-moi avec votre commune et le soin souhaité : je vous réponds rapidement avec une proposition. Un espace d'environ 2 × 3 mètres et une pièce au calme suffisent pour installer la table de massage.</p>
+</section>
+
 <!-- ===================== ATELIER + BONS CADEAUX ===================== -->
 <section id="bons-cadeaux">
   <p class="sous-titre">À offrir</p>
@@ -401,6 +470,27 @@
       document.getElementById('voile-noel').style.display = 'flex';
     }
   })();
+</script>
+
+<!-- Données structurées SEO : zone d'intervention -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "L'Échappée Mel",
+  "description": "Massages bien-être à domicile pour les femmes : amma assis, Chi Nei Tsang, abhyanga, massage femme enceinte.",
+  "url": "https://lechappeemel.fr",
+  "telephone": "+33684744933",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Durrenentzen",
+    "postalCode": "68320",
+    "addressRegion": "Grand Est",
+    "addressCountry": "FR"
+  },
+  "areaServed": ["Colmar", "Neuf-Brisach", "Marckolsheim", "Durrenentzen", "Kunheim", "Biesheim", "Volgelsheim", "Urschenheim", "Wolfgantzen", "Fortschwihr", "Horbourg-Wihr", "Andolsheim", "Grussenheim", "Sundhoffen", "Jebsheim", "Muntzenheim", "Wickerschwihr", "Holtzwihr", "Bischwihr", "Houssen", "Sainte-Croix-en-Plaine", "Appenwihr", "Logelheim", "Artzenheim", "Baltzenheim", "Artolsheim", "Elsenheim", "Ohnenheim", "Bootzheim", "Heidolsheim", "Mackenheim", "Schwobsheim", "Richtolsheim", "Hessenheim", "Bœsenbiesen", "Eguisheim", "Ingersheim", "Wettolsheim", "Turckheim", "Wintzenheim", "Niedermorschwihr", "Obermorschwihr", "Dessenheim", "Heiteren", "Widensolen", "Obersaasheim", "Hettenschlag", "Weckolsheim", "Vogelgrun", "Algolsheim", "Balgau", "Fessenheim", "Hirtzfelden", "Nambsheim", "Rustenhart"],
+  "sameAs": ["https://www.instagram.com/lechappee_mel_68", "https://www.facebook.com/share/1Dk5VETYS5/"]
+}
 </script>
 
 </body>
