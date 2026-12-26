@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aperçu — Bulle d'hiver (maquette)</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Dosis', 'Century Gothic', 'Trebuchet MS', sans-serif; background: #F7F2EA; color: #4A4038; }
+
+  .bandeau-apercu {
+    background: #4A4436; color: #F7F2EA; text-align: center;
+    padding: 10px 5%; font-size: 0.9rem; letter-spacing: 1px;
+  }
+  .fausse-page { text-align: center; padding: 50px 8%; color: #9A9184; }
+  .fausse-page h1 { color: #C9BFAF; font-size: 2.2rem; letter-spacing: 4px; margin-bottom: 16px; }
+  .rouvrir {
+    margin-top: 24px; border: 1px solid #C88C6A; background: transparent;
+    color: #8A5F45; border-radius: 999px; padding: 10px 22px;
+    font: inherit; cursor: pointer;
+  }
+
+  .voile {
+    position: fixed; inset: 0;
+    background: rgba(58, 49, 56, 0.72);
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px; z-index: 100;
+  }
+  .bulle {
+    position: relative;
+    background: #C88C6A;
+    border-radius: 24px;
+    max-width: 430px; width: 100%;
+    padding: 42px 36px 34px;
+    text-align: center;
+    border: 1px solid rgba(247, 242, 234, 0.7);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    color: #2A2430;
+    overflow: hidden;
+  }
+  .bulle .fermer {
+    position: absolute; top: 12px; right: 16px;
+    background: none; border: none; cursor: pointer;
+    font-size: 1.3rem; color: #2A2430; opacity: 0.65;
+  }
+  .bulle .fermer:hover { opacity: 1; }
+
+  .flocon { position: absolute; top: -14px; pointer-events: none; opacity: 0; animation: chute-flocon 7s linear infinite; }
+  @keyframes chute-flocon {
+    0% { transform: translateY(0); opacity: 0; }
+    15% { opacity: 0.8; }
+    85% { opacity: 0.8; }
+    100% { transform: translateY(380px); opacity: 0; }
+  }
+
+  .illustration { margin: 4px auto 10px; display: block; }
+  .bulle h2 { color: #2A2430; font-size: 1.75rem; letter-spacing: 2.5px; margin-bottom: 10px; font-weight: 600; }
+  .bulle p { font-size: 1.02rem; line-height: 1.55; margin-bottom: 8px; color: #2A2430; }
+  .bulle .accroche-hiver { color: #3A3138; font-weight: 600; font-size: 1.12rem; letter-spacing: 1px; }
+  .bulle .btn {
+    display: inline-block; margin-top: 18px;
+    background: #3A3138; color: #F7F2EA; text-decoration: none;
+    padding: 13px 30px; border-radius: 999px;
+    font-weight: 600; letter-spacing: 1px; font-size: 1.05rem;
+    transition: background 0.15s ease;
+  }
+  .bulle .btn:hover { background: #2A2430; }
+  .bulle .mini-note { margin-top: 14px; font-size: 0.85rem; font-style: italic; color: #3A3138; }
+</style>
+</head>
+<body>
+
+<div class="bandeau-apercu">Maquette d'aperçu — cette version d'hiver n'est <strong>pas encore</strong> intégrée à votre index.html.</div>
+
+<div class="fausse-page">
+  <h1>L'ÉCHAPPÉE MEL</h1>
+  <p>(Aperçu du site en arrière-plan)</p>
+  <button class="rouvrir" id="rouvrir" style="display:none;" onclick="document.getElementById('voile-hiver').style.display='flex'; this.style.display='none';">Afficher à nouveau la bulle</button>
+</div>
+
+<div class="voile" id="voile-hiver">
+  <div class="bulle" role="dialog" aria-modal="true" aria-labelledby="titre-hiver">
+    <button class="fermer" title="Fermer" aria-label="Fermer l'aperçu" onclick="document.getElementById('voile-hiver').style.display='none'; document.getElementById('rouvrir').style.display='inline-block';">✕</button>
+
+    <svg class="flocon" style="left: 18%; animation-delay: 0s;" width="12" height="12" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M0,-6 V6 M-5,-3 L5,3 M-5,3 L5,-3" stroke="#F7F2EA" stroke-width="1" fill="none" stroke-linecap="round"/></svg>
+    <svg class="flocon" style="left: 42%; animation-delay: 2.2s;" width="12" height="12" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M0,-6 V6 M-5,-3 L5,3 M-5,3 L5,-3" stroke="#F7F2EA" stroke-width="1" fill="none" stroke-linecap="round"/></svg>
+    <svg class="flocon" style="left: 68%; animation-delay: 4.1s;" width="12" height="12" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M0,-6 V6 M-5,-3 L5,3 M-5,3 L5,-3" stroke="#F7F2EA" stroke-width="1" fill="none" stroke-linecap="round"/></svg>
+    <svg class="flocon" style="left: 84%; animation-delay: 1.2s;" width="12" height="12" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M0,-6 V6 M-5,-3 L5,3 M-5,3 L5,-3" stroke="#F7F2EA" stroke-width="1" fill="none" stroke-linecap="round"/></svg>
+
+    <svg class="illustration" width="180" height="110" viewBox="0 0 180 110" aria-hidden="true">
+      <g stroke="#F7F2EA" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M90 6 V24 M81 15 H99 M84 9 L96 21 M96 9 L84 21" stroke-width="1.4" />
+        <rect x="55" y="48" width="70" height="48" rx="3" />
+        <rect x="50" y="38" width="80" height="12" rx="2" />
+        <path d="M90 38 V96" />
+        <path d="M90 38 C78 20 62 28 70 36 C75 40 90 38 90 38 C102 20 118 28 110 36 C105 40 90 38 90 38" />
+      </g>
+    </svg>
+
+    <h2 id="titre-hiver">l'hiver est là</h2>
+    <p class="accroche-hiver">Offrez une parenthèse bien-être</p>
+    <p>Le bon cadeau L'Échappée Mel : un massage à domicile, pour vous détendre pendant la saison froide.</p>
+    <a class="btn" href="#">Commander un bon cadeau</a>
+    <p class="mini-note">Commande simple par SMS ou Instagram</p>
+  </div>
+</div>
+
+</body>
+</html>
