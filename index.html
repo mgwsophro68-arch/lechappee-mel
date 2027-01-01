@@ -133,6 +133,11 @@
   .soin p { font-size: 0.98rem; opacity: 0.9; }
   .soin .note-certificat { margin-top: 10px; font-size: 0.88rem; color: var(--terra); font-weight: 600; opacity: 1; }
   .soin.bientot { border-style: dashed; opacity: 0.75; }
+  .precautions {
+    max-width: 760px; margin: 30px auto 0; text-align: center;
+    font-weight: 700; font-style: italic; font-size: 1rem;
+    color: #4A3F35;
+  }
 
   /* ===== Zone d'intervention ===== */
   #zone { background: var(--creme); }
@@ -242,7 +247,6 @@
     font-weight: 600; letter-spacing: 1px; font-size: 1.05rem;
   }
   .bulle-hiver .btn-hiver:hover { background: var(--olive-fonce); }
-  .bulle-hiver .mini-note { margin-top: 14px; font-size: 0.85rem; font-style: italic; opacity: 0.75; color: var(--creme-2); }
 
   /* Flocons qui tombent dans la bulle d'hiver */
   .flocon { position: absolute; top: -14px; pointer-events: none; opacity: 0; animation: chute-flocon 7s linear infinite; }
@@ -315,6 +319,7 @@
 <section id="soins">
   <p class="sous-titre">Les massages bien-être</p>
   <h2>Choisissez votre parenthèse</h2>
+  <p class="precautions">Précautions et contre-indications : Les massages proposés sont des massages de bien-être et de relaxation non thérapeutiques, non médicaux. Aussi, je me réserve le droit de demander un certificat médical de non-contre-indication selon votre condition physique, vos antécédents ou votre parcours de soins. En cas de doute, n'hésitez pas à me contacter avant de réserver : nous prendrons le temps d'échanger ensemble.</p>
   <div class="grille">
     <div class="soin">
       <h3>Amma assis <small style="font-weight:400">(homme / femme)</small></h3>
@@ -451,20 +456,23 @@
     <svg class="etoile-fond e4" width="10" height="10" viewBox="-8 -8 16 16"><path d="M0,-7 L1.4,-1.4 L7,0 L1.4,1.4 L0,7 L-1.4,1.4 L-7,0 L-1.4,-1.4 Z" fill="none" stroke="#D9BC7A" stroke-width="0.9"/></svg>
     <svg class="etoile-fond e5" width="13" height="13" viewBox="-8 -8 16 16"><path d="M0,-7 L1.4,-1.4 L7,0 L1.4,1.4 L0,7 L-1.4,1.4 L-7,0 L-1.4,-1.4 Z" fill="none" stroke="#D9BC7A" stroke-width="0.9"/></svg>
     <svg class="etoile-fond e6" width="9" height="9" viewBox="-8 -8 16 16"><path d="M0,-7 L1.4,-1.4 L7,0 L1.4,1.4 L0,7 L-1.4,1.4 L-7,0 L-1.4,-1.4 Z" fill="none" stroke="#D9BC7A" stroke-width="0.9"/></svg>
-    <svg class="illustration" width="120" height="86" viewBox="0 0 160 110" aria-hidden="true">
-      <g stroke="#D9BC7A" stroke-width="2" fill="none" stroke-linecap="round">
-        <rect x="52" y="44" width="56" height="42" rx="3" />
-        <rect x="48" y="36" width="64" height="10" rx="2" />
-        <path d="M108 50 h10 q12 0 12 12 q0 12 -12 12 h-10" />
-        <path d="M70 28 q-6 -10 2 -18 M86 28 q-6 -10 2 -18 M102 28 q-6 -10 2 -18" stroke-width="1.6" opacity="0.8"/>
-        <path d="M40 96 h80" stroke-width="2"/>
+    <svg class="illustration" width="190" height="126" viewBox="0 0 180 120" aria-hidden="true">
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <path d="M70 30 C62 22 78 18 70 8" fill="none" stroke="#F7F2EA" stroke-width="3" opacity="0.9" />
+        <path d="M91 32 C83 23 99 18 91 6" fill="none" stroke="#F7F2EA" stroke-width="3" opacity="0.9" />
+        <path d="M112 30 C104 22 120 18 112 8" fill="none" stroke="#F7F2EA" stroke-width="3" opacity="0.9" />
+        <path d="M122 60 H133 C151 60 151 86 133 86 H120 V76 H132 C139 76 139 70 132 70 H122 Z" fill="#F7F2EA" stroke="#4A3F35" stroke-width="2" />
+        <ellipse cx="86" cy="105" rx="52" ry="8" fill="#F7F2EA" stroke="#4A3F35" stroke-width="2" />
+        <path d="M48 52 H124 V78 C124 94 111 102 86 102 C61 102 48 94 48 78 Z" fill="#FAF7F2" stroke="#4A3F35" stroke-width="2" />
+        <ellipse cx="86" cy="52" rx="38" ry="9" fill="#FAF7F2" stroke="#4A3F35" stroke-width="2" />
+        <ellipse cx="86" cy="52" rx="30" ry="5.5" fill="#8A5F45" opacity="0.85" />
+        <path d="M86 82 C82 77 73 80 75 87 C77 93 86 97 86 97 C86 97 95 93 97 87 C99 80 90 77 86 82 Z" fill="#C88C6A" />
       </g>
     </svg>
-    <h2>L'hiver est là</h2>
-    <p class="accroche-hiver">Offrez-vous une parenthèse bien-être</p>
+    <h2>L'Hiver est là</h2>
+    <p class="accroche-hiver"><strong>Réservez votre massage bien-être</strong></p>
     <p>Un massage à domicile, au chaud chez vous, pour vous détendre pendant la saison froide.</p>
-    <a class="btn-hiver" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">Réserver ma parenthèse</a>
-    <p class="mini-note">Réservation simple sur Glaads</p>
+    <a class="btn-hiver" href="https://glaads.com/profil-professionnel/l-echappee-mel" target="_blank" rel="noopener">Réservez sur Glaads</a>
   </div>
 </div>
 <script>
